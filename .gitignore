@@ -1,0 +1,19 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Monte Carlo samples: remade in a few seconds by python -m megawatts.run
+data/
+
+# Vector figures for the poster: remade by python -m megawatts.figures.
+# The review PNGs next to them are committed.
+figures/*.svg
+
+# Operating system
+.DS_Store

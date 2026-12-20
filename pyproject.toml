@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "megawatts-and-magnitudes"
+version = "1.0.0"
+description = "An open Python model of what orbital AI data centres cost in mass, money and night sky."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ahanaf Aziz" }]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "SALib>=1.5",
+    "skyfield>=1.48",
+    "skyfield-data>=6.0",
+    "matplotlib>=3.8",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]

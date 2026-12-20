@@ -1,0 +1,86 @@
+{
+  "seed": 2026,
+  "n_designs": 200000,
+  "sobol_base": 16384,
+  "input_ranges": {
+    "log10_pv_w_per_kg": {
+      "low": 1.4771212547196624,
+      "high": 2.2174839442139063,
+      "source": "Table V: 30-165 W/kg"
+    },
+    "pv_w_per_m2": {
+      "low": 200.0,
+      "high": 400.0,
+      "source": "ours: around JPL base 300 W/m2"
+    },
+    "overhead": {
+      "low": 1.15,
+      "high": 1.35,
+      "source": "ours: around JPL base 1.25"
+    },
+    "pmad_eff": {
+      "low": 0.88,
+      "high": 0.95,
+      "source": "Table V"
+    },
+    "sunlit": {
+      "low": 0.85,
+      "high": 0.98,
+      "source": "ours: high-sunlight part of Table V range 0.6-0.98"
+    },
+    "pv_eol": {
+      "low": 0.75,
+      "high": 0.95,
+      "source": "Table V"
+    },
+    "battery_wh_per_kg": {
+      "low": 150.0,
+      "high": 265.0,
+      "source": "Table V"
+    },
+    "depth_of_discharge": {
+      "low": 0.3,
+      "high": 0.8,
+      "source": "Table V"
+    },
+    "rad_kg_per_m2": {
+      "low": 2.0,
+      "high": 10.0,
+      "source": "Table V"
+    },
+    "rad_emissivity": {
+      "low": 0.8,
+      "high": 0.95,
+      "source": "Table V"
+    },
+    "rad_view": {
+      "low": 0.7,
+      "high": 0.9,
+      "source": "Table V"
+    },
+    "rad_temp_k": {
+      "low": 300.0,
+      "high": 400.0,
+      "source": "Table V"
+    },
+    "env_fraction": {
+      "low": 0.1,
+      "high": 0.4,
+      "source": "ours: Turyshev Eq. 34 uses xi = 0.2 and 0.4 as examples"
+    },
+    "fixed_kg_per_kw": {
+      "low": 5.0,
+      "high": 30.0,
+      "source": "Table X: illustrative 5-30 kg/kW"
+    }
+  },
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "SALib": "1.6.0",
+    "skyfield": "1.55",
+    "skyfield-data": "7.0.0",
+    "matplotlib": "3.11.2"
+  }
+}
